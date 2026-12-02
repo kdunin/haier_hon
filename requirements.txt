@@ -1,1 +1,1 @@
-pyhOn @ git+https://github.com/KDunin/pyhOn.git@main
+pyhOn @ git+https://github.com/KDunin/pyhOn.git@v0.20.0

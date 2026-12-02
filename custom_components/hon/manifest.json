@@ -13,7 +13,7 @@
     "pyhon"
   ],
   "requirements": [
-    "pyhOn @ git+https://github.com/KDunin/pyhOn.git@main"
+    "pyhOn @ git+https://github.com/KDunin/pyhOn.git@v0.20.0"
   ],
   "version": "0.15.0"
 }
